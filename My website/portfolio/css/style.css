@@ -1,0 +1,567 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0f172a;
+    color: white;
+}
+
+                                            /* ================= HEADER ================= */
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #0f172a;
+    transition: transform 0.4s ease;
+    z-index: 1000;
+}
+
+.header.hide {
+    transform: translateY(-100%);
+}
+
+.logo {
+    font-size: 25px;
+    color: #00f2ff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #00f2ff;
+}
+
+                                       /* ================= HOME SECTION ================= */
+
+.home {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 180px 100px 0 100px;
+    min-height: 100vh;
+}
+
+.home-content {
+    flex: 1;
+}
+
+.home-content h1 {
+    font-size: 40px;
+}
+
+.home-content h1 span {
+    color: #00f2ff;
+}
+
+.home-content h3 {
+    font-size: 25px;
+    margin: 10px 0;
+}
+
+.social-icons {
+    margin: 25px 0;
+}
+
+.social-icons a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    font-size: 22px;
+    margin: 0 10px;
+    transition: 0.4s;
+    background: #1f242d;
+}
+
+                                                     /* Instagram */
+.social-icons a:nth-child(1) {
+    color: #e1306c;
+    border: 2px solid #e1306c;
+}
+
+.social-icons a:nth-child(1):hover {
+    background: #e1306c;
+    color: white;
+    box-shadow: 0 0 20px #e1306c;
+}
+
+                                                    /* TikTok */
+.social-icons a:nth-child(2) {
+    color: white;
+    border: 2px solid white;
+}
+
+.social-icons a:nth-child(2):hover {
+    background: white;
+    color: #1f242d;
+    box-shadow: 0 0 20px white;
+}
+
+                                                     /* Telegram */
+.social-icons a:nth-child(3) {
+    color: #229ED9;
+    border: 2px solid #229ED9;
+}
+
+.social-icons a:nth-child(3):hover {
+    background: #229ED9;
+    color: white;
+    box-shadow: 0 0 20px #229ED9;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 25px;
+    background: #00f2ff;
+    color: black;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+}
+
+                                              /* ================= AVATAR ================= */
+
+.home-img {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+    margin-top: 20px;
+}
+
+.avatar-glow {
+    width: 300px;
+    height: 300px;
+    padding: 6px;
+    border-radius: 50%;
+    background: linear-gradient(45deg, cyan, blue, purple, cyan);
+    background-size: 300%;
+    animation: rotateGlow 4s linear infinite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.avatar-glow img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+@keyframes rotateGlow {
+    0% { background-position: 0%; }
+    100% { background-position: 300%; }
+}
+
+                                              /* ================= SKILLS ================= */
+
+.skills {
+    padding: 100px;
+    text-align: center;
+}
+
+.skills-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.skill-box {
+    background: #1e293b;
+    padding: 40px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.skill-box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 20px #00f2ff;
+}
+
+.skill-box i {
+    font-size: 40px;
+    color: #00f2ff;
+    margin-bottom: 15px;
+}
+
+                                             /* ================= SCROLL REVEAL ================= */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+#theme-toggle {
+    background: none;
+    border: 2px solid #00f2ff;
+    color: #00f2ff;
+    padding: 6px 12px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#theme-toggle:hover {
+    background: #00f2ff;
+    color: black;
+}
+
+body.light-theme {
+    background: white;
+    color: black;
+}
+
+body.light-theme .header {
+    background: white;
+}
+
+body.light-theme .logo {
+    color: black;
+}
+
+body.light-theme .navbar a {
+    color: black;
+}
+                                            /* 📱 Адаптация под телефон */
+@media (max-width: 768px) {
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .card {
+        width: 90%;
+        max-width: 300px;
+    }
+
+    .hero {
+        text-align: center;
+    }
+
+    .social-icons {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}
+
+                                                          /* MODAL */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(10, 15, 30, 0.85);
+  backdrop-filter: blur(10px);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: linear-gradient(145deg, #1e2a47, #16213e);
+  padding: 40px;
+  border-radius: 20px;
+  width: 400px;
+  text-align: center;
+  color: white;
+  animation: scaleIn 0.3s ease;
+}
+
+.close {
+  position: absolute;
+  right: 30px;
+  top: 20px;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+@keyframes scaleIn {
+  from {
+    transform: scale(0.7);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+/* ========================= */
+                                                         /* MOBILE VERSION */
+/* ========================= */
+
+@media (max-width: 768px) {
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    .hero-text {
+        align-items: center;
+    }
+
+    .hero-text h1 {
+        font-size: 28px;
+        line-height: 1.3;
+    }
+
+    .hero-text h2 {
+        font-size: 32px;
+    }
+
+    .hero-text h3 {
+        font-size: 18px;
+    }
+
+    .social-icons {
+        justify-content: center;
+    }
+
+    .hero img {
+        width: 220px;
+        height: 220px;
+        margin-top: 30px;
+    }
+
+    .about-cards {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .card {
+        width: 90%;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+}
+/* ========================= */
+/* CONTACT SECTION */
+/* ========================= */
+
+.contact {
+    padding: 80px 10%;
+}
+
+.contact h2 {
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 32px;
+}
+
+.contact-container {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+}
+
+.contact-form,
+.contact-comments {
+    flex: 1;
+    background: linear-gradient(145deg, #1e2a47, #16213e);
+    padding: 30px;
+    border-radius: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+}
+
+.contact-form textarea {
+    height: 120px;
+    resize: none;
+}
+
+.comment-box {
+    background: rgba(255,255,255,0.05);
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* 📱 Адаптация */
+@media (max-width: 768px) {
+    .contact-container {
+        flex-direction: column;
+    }
+}
+/* ================= CONTACT ================= */
+
+.contact {
+    padding: 100px 10%;
+}
+
+.contact h2 {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 60px;
+}
+
+.contact-container {
+    display: flex;
+    gap: 40px;
+}
+
+.glow-card {
+    flex: 1;
+    background: linear-gradient(145deg, #1e2a47, #16213e);
+    padding: 35px;
+    border-radius: 20px;
+    transition: 0.3s;
+    box-shadow: 0 0 20px rgba(0, 242, 255, 0.2);
+}
+
+.glow-card:hover {
+    box-shadow: 0 0 40px rgba(0, 242, 255, 0.6);
+    transform: translateY(-5px);
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-comments input,
+.contact-comments textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+}
+
+.contact-form textarea,
+.contact-comments textarea {
+    height: 120px;
+    resize: none;
+}
+
+#comments-list {
+    margin-bottom: 20px;
+}
+
+.comment {
+    background: rgba(255,255,255,0.05);
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+/* 📱 MOBILE */
+
+@media (max-width: 768px) {
+    .contact-container {
+        flex-direction: column;
+    }
+}
+.about-section {
+  padding: 120px 10%;
+  text-align: center;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+
+.about-section h2 {
+  font-size: 42px;
+  margin-bottom: 30px;
+}
+
+.about-section p {
+  max-width: 700px;
+  margin: 0 auto 60px;
+  line-height: 1.6;
+  color: #aaa;
+}
+
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  perspective: 1200px;
+}
+
+.stat-card {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 50px 40px;
+  border-radius: 20px;
+  width: 220px;
+  backdrop-filter: blur(15px);
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+  transform-style: preserve-3d;
+}
+
+/* Левая карточка */
+.stat-card:nth-child(1):hover {
+  transform: rotateY(15deg);
+  box-shadow: 0 20px 40px rgba(0, 255, 255, 0.25);
+}
+
+/* Центральная карточка */
+.stat-card:nth-child(2):hover {
+  transform: rotateX(12deg);
+  box-shadow: 0 20px 40px rgba(0, 255, 255, 0.25);
+}
+
+/* Правая карточка */
+.stat-card:nth-child(3):hover {
+  transform: rotateY(-15deg);
+  box-shadow: 0 20px 40px rgba(0, 255, 255, 0.25);
+}

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"> -->
+    <!-- <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script> -->
+</head>
+
+<body>
+
+<header class="header">
+    <a href="#" class="logo">PORTFOLIO</a>
+
+    <nav class="navbar">
+        <a href="#home">Home</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+        <a href="#about me">About Me</a>
+    </nav>
+
+    <i class='bx bx-moon' id="theme-toggle"></i>
+</header>
+
+<!-- HOME -->
+<section class="home reveal" id="home" data-aos="fade-up">
+    <div class="home-content">
+        <h1>Hi, I'm <span>Artur</span></h1>
+        <h3>Personal Portfolio Website</h3>
+        <p>Cadet in KHNUVS</p>
+
+        <div class="social-icons">
+            <a href="https://www.instagram.com/artur__fokin?igsh=MWVmNWM5NGp1MXp1aQ==&utm_source=ig_contact_invite"><i class='bx bxl-instagram'></i></a>
+            <a href="https://www.tiktok.com/@artur_fokinn?_r=1&_t=ZS-93vRfDeSwtO"><i class='bx bxl-tiktok'></i></a>
+            <a href="https://t.me/artur_fokin"><i class='bx bxl-telegram'></i></a>
+        </div>
+
+        <a href="#contact" class="btn">My Social Media</a>
+    </div>
+
+    <div class="home-img">
+        <div class="avatar-glow">
+            <img src="assets/images/avatar1.png" alt="My Photo">
+        </div>
+    </div>
+</section>
+
+<section class="about-section reveal" id="about me" data-aos="fade-up">
+  <div class="container">
+    <h2>About Me</h2>
+    <p>
+      Привет! Я увлекаюсь веб-разработкой и создаю современные сайты, используя HTML, CSS и JavaScript.
+Этот сайт я разработал примерно за месяц,шаг за шагом улучшая его дизайн и функциональность, уделяя внимание как дизайну, так и качеству кода.
+Постоянно учусь, совершенствую навыки и стремлюсь к созданию более масштабных и профессиональных проектов.
+    </p>
+
+    <div class="stats">
+      <div class="stat-card">
+        <h3>8</h3>
+        <p>Оценка что была по информатике</p>
+      </div>
+
+      <div class="stat-card">
+        <h3>2+</h3>
+        <p>Выполненых проекта</p>
+      </div>
+
+      <div class="stat-card">
+        <h3>1</h3>
+        <p>Месяц активной разработки</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="skills reveal" id="skills" data-aos="fade-up">
+    <h2>My Sections</h2>
+
+    <div class="skills-container">
+
+        <div class="skill-box" data-info="My best photography works">
+            <i class='bx bx-camera'></i>
+            <h3>Photography</h3>
+        </div>
+
+        <div class="skill-box" data-info="My music playlist">
+            <i class='bx bx-headphone'></i>
+            <h3>Playlist</h3>
+        </div>
+
+        <div class="skill-box" data-info="Support or donation page">
+            <i class='bx bx-wallet'></i>
+            <h3>Support</h3>
+        </div>
+
+        <div class="skill-box" data-info="My projects and achievements">
+            <i class='bx bx-code-alt'></i>
+            <h3>Projects</h3>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact reveal" id="contact" data-aos="fade-up">
+    <h2>Contact Me</h2>
+
+    <div class="contact-container">
+
+        <!-- FORM -->
+        <div class="contact-form glow-card">
+            <h3>Send Message</h3>
+
+            <form>
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" placeholder="Your Message" required></textarea>
+
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </div>
+
+        <!-- COMMENTS -->
+        <div class="contact-comments glow-card">
+            <h3>Comments</h3>
+
+            <div id="comments-list"></div>
+
+            <input type="text" id="comment-name" placeholder="Your Name">
+            <textarea id="comment-text" placeholder="Write a comment..."></textarea>
+            <button id="add-comment" class="btn">Post Comment</button>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2 id="modal-title">Title</h2>
+    <p id="modal-text">Text</p>
+  </div>
+</div>
+
+<!-- AOS -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<!-- Custom JS -->
+<script src="js/script.js"></script>
+
+</body>
+</html>
